@@ -1,0 +1,222 @@
+[
+  {
+    "id": "test_001",
+    "name": "Basic AI Question",
+    "question": "What is artificial intelligence?",
+    "expected_answer": "Artificial Intelligence (AI) is a branch of computer science that aims to create machines capable of intelligent behavior",
+    "contexts": [],
+    "metadata": {
+      "category": "basic",
+      "difficulty": "easy",
+      "topic": "ai_fundamentals"
+    },
+    "thresholds": {
+      "faithfulness": 0.7,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.6,
+      "context_recall": 0.7,
+      "answer_correctness": 0.7,
+      "answer_similarity": 0.8
+    },
+    "tags": ["ai", "basic", "definition"],
+    "enabled": true
+  },
+  {
+    "id": "test_002",
+    "name": "Machine Learning Definition",
+    "question": "What is machine learning?",
+    "expected_answer": "Machine Learning (ML) is a subset of AI that enables computers to learn and improve from experience without being explicitly programmed",
+    "contexts": [],
+    "metadata": {
+      "category": "basic",
+      "difficulty": "easy",
+      "topic": "machine_learning"
+    },
+    "thresholds": {
+      "faithfulness": 0.7,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.6,
+      "context_recall": 0.7,
+      "answer_correctness": 0.7,
+      "answer_similarity": 0.8
+    },
+    "tags": ["ai", "machine_learning", "definition"],
+    "enabled": true
+  },
+  {
+    "id": "test_003",
+    "name": "RAG System Components",
+    "question": "What are the key components of a RAG system?",
+    "expected_answer": "The key components include document store, embedding model, retriever, generator, and optionally a reranker",
+    "contexts": [],
+    "metadata": {
+      "category": "intermediate",
+      "difficulty": "medium",
+      "topic": "rag_systems"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.7,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["rag", "components", "architecture"],
+    "enabled": true
+  },
+  {
+    "id": "test_004",
+    "name": "RAG Benefits",
+    "question": "What are the benefits of using RAG systems?",
+    "expected_answer": "Benefits include up-to-date information, reduced hallucination, transparency with source citation, cost-effectiveness, and domain-specific customization",
+    "contexts": [],
+    "metadata": {
+      "category": "intermediate",
+      "difficulty": "medium",
+      "topic": "rag_systems"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.8,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["rag", "benefits", "advantages"],
+    "enabled": true
+  },
+  {
+    "id": "test_005",
+    "name": "Testing Framework Types",
+    "question": "What are the different types of software testing frameworks?",
+    "expected_answer": "Types include unit testing frameworks, integration testing frameworks, end-to-end testing frameworks, performance testing frameworks, and API testing frameworks",
+    "contexts": [],
+    "metadata": {
+      "category": "intermediate",
+      "difficulty": "medium",
+      "topic": "testing"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.8,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["testing", "frameworks", "types"],
+    "enabled": true
+  },
+  {
+    "id": "test_006",
+    "name": "Deep Learning Explanation",
+    "question": "Explain what deep learning is and how it differs from traditional machine learning",
+    "expected_answer": "Deep learning is a subset of machine learning that uses artificial neural networks with multiple layers to model complex patterns in data, particularly successful in image recognition, NLP, and speech recognition",
+    "contexts": [],
+    "metadata": {
+      "category": "advanced",
+      "difficulty": "hard",
+      "topic": "deep_learning"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.7,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["ai", "deep_learning", "neural_networks", "advanced"],
+    "enabled": true
+  },
+  {
+    "id": "test_007",
+    "name": "RAG Architecture Types",
+    "question": "What are the different types of RAG architectures?",
+    "expected_answer": "RAG architecture types include dense retrieval, sparse retrieval, hybrid retrieval, and multi-hop RAG",
+    "contexts": [],
+    "metadata": {
+      "category": "advanced",
+      "difficulty": "hard",
+      "topic": "rag_architecture"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.8,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["rag", "architecture", "types", "advanced"],
+    "enabled": true
+  },
+  {
+    "id": "test_008",
+    "name": "Testing Best Practices",
+    "question": "What are the key best practices for software testing?",
+    "expected_answer": "Best practices include following the test pyramid, using AAA pattern, single responsibility principle, test independence, deterministic results, fast feedback, maintainability, and meaningful coverage",
+    "contexts": [],
+    "metadata": {
+      "category": "intermediate",
+      "difficulty": "medium",
+      "topic": "testing_practices"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.8,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["testing", "best_practices", "guidelines"],
+    "enabled": true
+  },
+  {
+    "id": "test_009",
+    "name": "AI Applications",
+    "question": "What are some real-world applications of artificial intelligence?",
+    "expected_answer": "AI applications include healthcare (medical diagnosis, drug discovery), finance (fraud detection, algorithmic trading), transportation (autonomous vehicles), education (personalized learning), and entertainment (recommendation systems)",
+    "contexts": [],
+    "metadata": {
+      "category": "intermediate",
+      "difficulty": "medium",
+      "topic": "ai_applications"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.8,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["ai", "applications", "use_cases"],
+    "enabled": true
+  },
+  {
+    "id": "test_010",
+    "name": "Complex RAG Question",
+    "question": "How does the retrieval process work in a RAG system and what factors affect its quality?",
+    "expected_answer": "The retrieval process involves converting queries to vectors, searching the document store for relevant passages, and retrieving top-k results. Quality factors include chunk size, overlap, embedding model choice, and retrieval strategy",
+    "contexts": [],
+    "metadata": {
+      "category": "advanced",
+      "difficulty": "hard",
+      "topic": "rag_retrieval"
+    },
+    "thresholds": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8,
+      "context_precision": 0.7,
+      "context_recall": 0.7,
+      "answer_correctness": 0.8,
+      "answer_similarity": 0.7
+    },
+    "tags": ["rag", "retrieval", "quality", "advanced"],
+    "enabled": true
+  }
+]
